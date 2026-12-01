@@ -1,0 +1,5 @@
+*.exe
+*.out
+student_management
+students.txt
+.vscode/
